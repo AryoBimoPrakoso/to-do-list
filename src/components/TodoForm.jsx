@@ -15,7 +15,7 @@ const TodoForm = ({ onAddTodo }) => {
         <div>
             <form onSubmit={handleSubmit} className='flex gap-2 mb-4'>
                 <input type="text" value={text} onChange={(e) => setText(e.target.value)} placeholder='Enter a new task' className="flex-1 px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400" />
-                <button type='submit' className='className="text-2xl font-bold text-center mb-4"'>Add task</button>
+                <button type='submit' className='text-xl text-white bg-[#121212] font-semibold text-center py-2 px-4 rounded-md'>Add task</button>
             </form>
 
         </div>
